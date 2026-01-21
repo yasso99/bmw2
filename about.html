@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<head>
+    <link rel="icon" type="img" href="img/BMW_logo_(gray).svg.png">
+    <title>CARS</title>
+    <style>body {
+    /* ربط الصورة كخلفية للموقع كله */
+    background-image: url('img/mbc.jpeg');
+    
+    /* جعل الخلفية ثابتة لا تتحرك مع السكرول */
+    background-attachment: fixed;
+    
+    /* جعل الصورة تغطي كامل مساحة الشاشة */
+    background-size: cover;
+    
+    /* وضع الصورة في المنتصف */
+    background-position: center;
+    
+    /* منع تكرار الصورة */
+    background-repeat: no-repeat;
+    
+    margin: 0;
+    padding: 0;
+}
+
+
+.btn-home{
+    border-radius: 15px;
+    background-color: rgb(0, 88, 0);
+    width: 70px;
+    height: 35px;
+    position: absolute;
+    right: 50px;
+    top: 3px;
+      display: flex;              
+  align-items: center;        
+  justify-content: center; 
+    color: #fff;                
+  text-decoration: none;        
+  font-weight: bold;
+}
+
+.car-1 {
+    width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: 33px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+.car-1-p {
+    margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: 20px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.car-2 { 
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -384px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+
+}
+
+.car-2-p {
+        margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -400px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-3 {
+        width: 420px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -761px;
+    right: -900px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-3-p {
+        margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 910px;
+    margin: 5px;
+    top: -781px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.car-4 {
+      width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -670px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-4-p {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -684px;
+   color: white;
+     display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-5 {
+      width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -689px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-5-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -709px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+    }
+
+.car-6 {
+       width: 420px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1072px;
+    right: -900px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-6-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 912px;
+    margin: 5px;
+    top: -1093px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.car-7 {
+        width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -1010px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-7-p {
+    margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -1030px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-8 {
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1010px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-8-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -1030px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.car-1-x {
+           width: 403px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1365px;
+    right: -900px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.car-1-p-x {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 912px;
+    margin: 5px;
+    top: -1380px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.newest { 
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: rgb(207, 176, 0);
+  font-size: 80px;
+  position: relative;
+ top: -1470px;
+ right: -14px;
+
+}
+.highlight {
+  color: #c0c0c0;
+}
+
+
+.new-1 {
+         width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -1430px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.new-1-p { 
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -1450px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.new-2{
+    width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1455px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.new-2-p{
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -1480px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.new-3 { 
+         width: 403px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1900px;
+    right: -900px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.new-3-p {
+    margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 912px;
+    margin: 5px;
+    top: -1925px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}</style>
+
+
+
+
+
+<!--HTML-->
+
+
+
+
+
+
+
+
+</head>
+<body>
+     <div>
+      <a href="./index.html" class="btn-home">Home</a>
+
+     </div>
+
+
+    <div><div>
+   <a> <img class="car-1" src="img/bmw m1.jpg"></a>
+    <div class="car-1-p"><p>BMW M1:
+Displacement: 3.5 liters (3453 cc)
+Engine code: BMW M88
+Power: around 277 hp
+Torque: 330 Nm
+0–100 km/h: about 5.6 seconds
+Top speed: 262 km/h</p></div>
+</div>
+
+<div>
+   <img class="car-2" src="img/bmw m2.jpg">
+   <div class="car-2-p"><p>BMW M2 Engine: 3.0L Twin-Turbo inline-6 (tuned S58)
+     Output: 523 hp Torque: ~650 Nm 0–100 km/h: 3.7–3.8 sec Top Speed: 302 km/h </p></div>
+</div>
+
+<div>
+    <img class="car-3" src="img/bmw m3.jpg">
+    <div class="car-3-p"><p>M3 Competition Sedan: 3.0L Twin-Turbo inline-6 Output: 523 hp 0–100 km/h: ~3.4–4.1 sec
+(xDrive vs RWD)</p></div>
+</div>
+
+<div>
+    <img class="car-4" src="img/bmw m4.jpg">
+    <div class="car-4-p"><p>M4 CS: (Competition Sport Special)
+Engine: 3.0L Twin-Turbo inline-6 (track optimized)
+Output: ~550 hp (historical CS range)
+0-100 km/h:4.0 sec</p></div>
+</div> 
+
+<div>
+    <img class="car-5" src="img/bmw m5.jpg">
+    <div class="car-5-p"><p>BMW M5:
+Engine: 4.4L Twin-Turbo V8 + Hybrid
+Output: 717-727 hp
+0-100 km/h: ~3.5 sec
+Engine: Twin-Turbo V8 (lightweight tuned)
+Output: ~627 hp
+0-100 km/h: ~2.9 sec (0-60 mph)
+Top Speed: ~306 km/h</p></div>
+</div>
+
+<div>
+    <img class="car-6" src="img/bmw m6.jpg">
+    <div class="car-6-p"><p>BMW M6: Engine: 4.4-liter V8 Twin-Turbo (S63 engine)
+Power: 560 hp (up to 600 hp in the Competition Package)
+Drive type: Rear-Wheel Drive (RWD)
+0–100 km/h: Around 4.1 seconds</p></div>
+
+<div>
+    <img class="car-7" src="img/bmw m7.jpg">
+    <div class="car-7-p"><p>
+       BMW M7: Engine: 4.4-liter Twin-Turbo V8 (S68)
+Horsepower: around 720–750 hp
+Torque: about 800–850 Nm
+0–100 km/h: around 3.1 seconds
+Top speed: about 305 km/h (electronically limited)</p></div>
+</div>
+
+<div>
+    <img class="car-8" src="img/bmw m8.jpg">
+    <div class="car-8-p"><p>BMW M8:
+617 hp (in the M8 Competition version)Torque:
+750 Nm 0–100 km/h (0–62 mph):
+3.2 seconds Transmission:
+8-speed M Steptronic automaticTop Speed:
+250 km/h (electronically limited)</p></div>
+</div>
+
+<!--خلصت ال M-->
+
+<div>
+    <img class="car-1-x" src="img/bmw x1.jpg">
+    <div class="car-1-p-x"><p>BMW X1:
+1.5L 3-cylinder turbo
+Power: 136 hp
+Transmission: 7-speed dual-clutch automatic
+0–100 km/h: 9.2 seconds
+2.0L 4-cylinder turbo
+Power: 218 hp
+0–100 km/h: 7.1 seconds</p></div>
+</div>
+<!--newest-->
+<div>
+    <p class="newest">THE NEWEST IN <span class="highlight">2026</span></p>
+</div>
+
+
+
+
+
+
+<div>
+    <img class="new-1" src="img/bmw m5 sedan.jpg">
+    <div class="new-1-p"><p>Power (HP): 601 horsepower
+Torque (NM): 820 Nm
+0–100 km/h: around 3.9 seconds
+Top speed: 230 km/h (electronically limited)
+Drivetrain: Dual-motor all-wheel drive (xDrive)
+Battery: 81.2 kWh usable
+Range: around 455–506 km (WLTP)</p></div>
+</div>
+
+<div>
+    <img class="new-2" src="img/bmw x3 m50.jpg">
+    <div class="new-2-p"><p>Power (HP): 313 horsepower (up to 326 hp with Boost Mode)
+Torque (NM): 494 Nm
+0–100 km/h: 5.6 seconds
+Top Speed: 180 km/h (electronically limited)
+Drivetrain: Dual-motor all-wheel drive (xDrive)
+Battery: 64.7 kWh usable
+Range: around 413–440 km (WLTP)</p></div>
+</div>
+
+
+<div>
+    <img class="new-3" src="img/bmw-i3.jpg">
+    <div class="new-3-p"><p>Power (HP): 170 horsepower (184 hp in the i3s version)
+Torque (NM): 250 Nm (270 Nm for i3s)
+0–100 km/h: 7.3 seconds (6.9 seconds for i3s)
+Top Speed: 150 km/h (160 km/h for i3s)
+Drivetrain: Rear-wheel drive (RWD)
+Battery: 42.2 kWh lithium-ion
+Range: around 280–310 km (WLTP)</p></div>
+</div>
+
+
+<!--.....................................................MOTOBIKES....................................................-->
+</body>

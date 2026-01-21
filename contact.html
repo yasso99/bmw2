@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<head>
+   <link rel="icon" type="img" href="img/BMW_logo_(gray).svg.png">
+    <title>motobikes</title>
+    <style>body {
+    /* ربط الصورة كخلفية للموقع كله */
+    background-image: url('img//motorbike/motobike.png');
+    
+    /* جعل الخلفية ثابتة لا تتحرك مع السكرول */
+    background-attachment: fixed;
+    
+    /* جعل الصورة تغطي كامل مساحة الشاشة */
+    background-size: cover;
+    
+    /* وضع الصورة في المنتصف */
+    background-position: center;
+    position: relative;
+    /* منع تكرار الصورة */
+    background-repeat: no-repeat;
+    
+    margin: 0;
+    padding: 0;
+}
+
+.btn-home{
+    border-radius: 15px;
+    background-color: blue;
+    width: 70px;
+    height: 35px;
+    position: absolute;
+    right: 70px;
+    top: 3px;
+      display: flex;              
+  align-items: center;        
+  justify-content: center; 
+    color: #fff;                
+  text-decoration: none;        
+  font-weight: bold;
+}
+
+.moto-1 {
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: 33px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-1-p {
+        margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: 20px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+.moto-2 {
+         width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -384px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+
+}
+
+.moto-2-p {
+            margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -400px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+.moto-3 {
+          width: 330px;
+          height: 200px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -780px;
+    right: -955px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-3-p {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    right: -950px;
+    margin: 5px;
+    top: -800px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px;
+}
+
+
+.moto-4 {
+      width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -750px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-4-p {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    top: -790px;
+    left: 12px;
+    margin: 5px;
+    margin-top: 20px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+.moto-5 {
+           width: 330px;
+           height: 200px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1110px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.moto-5-p{
+  margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -1139px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+
+.moto-6 {
+       width: 330px;
+          height: 200px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1478px;
+    right: -955px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-6-p {
+   margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    right: -950px;
+    margin: 5px;
+    top: -1500px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px;
+}
+
+
+.moto-7 {
+  width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -1495px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-7-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    top: -1535px;
+    left: 12px;
+    margin: 5px;
+    margin-top: 20px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+.moto-8 {
+          width: 330px;
+           height: 200px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1890px;
+    right: -465px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+
+.moto-8-p {
+  margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -1918px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+
+
+.moto-9 {
+   width: 300px;
+          height: 200px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -2276px;
+    right: -955px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.moto-9-p {
+  margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    right: -950px;
+    margin: 5px;
+    top: -2299px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px;
+}
+
+
+.newest { 
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: rgb(207, 176, 0);
+  font-size: 80px;
+  position: relative;
+ top: -2300px;
+ right: -14px;
+
+}
+.highlight {
+  color: #c0c0c0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.newest-1 {
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -2180px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.newest-1-p {
+           margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -2200px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px
+}
+
+
+
+.newest-2{
+       width: 350px;
+          height: 220px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -390px;
+    right: -499px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.newest-2-p{
+     margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    right: -499px;
+    margin: 5px;
+    top: -410px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px;
+}
+
+.newest-3{
+     width: 350px;
+          height: 220px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -825px;
+    right: -955px;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+}
+
+.newest-3-p {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    right: -950px;
+    margin: 5px;
+    top: -850px;
+    color: white;
+      display: flex;
+  flex-wrap: wrap; /* بيخلي العناصر تنزل تحت بعض لو المكان ضيق */
+  gap: 10px;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif 90px;
+}</style>
+   
+</head>
+
+
+
+
+
+<!--                                         HTML                   -->
+
+
+
+
+
+
+
+<body>
+     <div>
+      <a href="./index.html" class="btn-home">Home</a>
+
+     </div>
+
+
+         <div><div>
+    <img class="moto-1" src="img/motorbike/BMW G 310 R.jpg">
+    <div class="moto-1-p"><p>BMW G 310 R: 313 cc, single-cylinder, 4-valve, DOHC
+ Power: around 34 hp at 9,250 RPM
+ Torque: about 28 Nm at 7,500 RPM
+ 0–100 km/h: approximately 7.5 to 8 seconds
+</p></div>
+</div>
+
+<div>
+     <img class="moto-2" src="img/motorbike/BMW F 900 R.jpg">
+    <div class="moto-2-p"><p>BMW F 900 R: parallel-twin, liquid-cooled
+ Power: 105 hp (77 kW) at 8,500 RPM
+ Torque: 92 Nm at 6,500 RPM
+ 0–100 km/h: about 3.7 seconds
+ Top speed: around 215 km/h
+ Transmission: 6-speed gearbox
+ Weight (wet): around 211 kg
+</p>
+</div>
+
+<div>
+     <img class="moto-3" src="img/motorbike/BMW S 1000 R.jpg">
+    <div class="moto-3-p"><p>BMW S 1000 R: inline 4-cylinder, liquid-cooled
+ 0–100 km/h: about 3.2 seconds
+ Top speed: around 250 km/h
+ Transmission: 6-speed with quickshifter
+ Weight (wet): around 199 kg
+ 
+</p>
+</div>
+
+<div>
+     <img class="moto-4" src="img/motorbike/r 12 nine t bmw.jpeg">
+    <div class="moto-4-p"><p>BMW R nineT
+Engine: 1170cc air/oil-cooled Boxer twin
+Power: 109 hp @ 7,250 rpm
+Torque: 116 Nm @ 6,000 rpm
+0–100 km/h: ~3.5 seconds
+</p>
+</div>
+
+<div>
+     <img class="moto-5" src="img/motorbike/bmw-g310r.jpg">
+    <div class="moto-5-p"><p>bmw-g310r, 4-stroke, liquid-cooled.
+Displacement: 313 cc.
+Power Output: ~34 hp (25 kW) @ 9,250 rpm.
+Torque: 28 Nm @ 7,500 rpm.
+Top Speed: Approx. 143 km/h (89 mph).
+</p>
+</div>
+
+<div>
+     <img class="moto-6" src="img/motorbike/bmw-gs-1250.jpeg">
+    <div class="moto-6-p"><p>BMW R 1250 GS Adventure
+Engine: 1254cc Boxer twin (ShiftCam technology)
+Power: 136 hp @ 7,750 rpm
+Torque: 143 Nm @ 6,250 rpm
+0–100 km/h: ~3.4 seconds
+</p>
+</div>
+
+<div>
+     <img class="moto-7" src="img/motorbike/m 1000 xr bmw.JPG">
+    <div class="moto-7-p"><p>m 1000 xr bmw,Engine Type: Water/oil-cooled 4-cylinder 4-stroke
+Maximum Power: 201 hp (148 kW) at 12,750 rpm.
+Maximum Torque: 113 Nm at 11,000 rpm.
+Top Speed: Over 275 km/h (170+ mph).
+</p>
+</div>
+
+
+<div>
+     <img class="moto-8" src="img/motorbike/r 18 bmw.jpg">
+    <div class="moto-8-p"><p>r18 bmw: Air/oil-cooled 
+Maximum Power: 91 hp (67 kW) at 4,750 rpm.
+Maximum Torque: 158 Nm (117 lb-ft) at 3,000 rpm.
+Top Speed: Over 180 km/h (approx. 111 mph).
+Fuel Consumption: 5.6 L/100 km.
+</p>
+</div>
+
+
+<div>
+     <img class="moto-9" src="img/motorbike/BMW-R-1300-GS.JPG">
+    <div class="moto-9-p"><p>
+    R1300 gs bmw: Air/liquid-cooled two-cylinder 
+Maximum Power: 145 hp (107 kW) at 7,750 rpm.
+Maximum Torque: 149 Nm (110 lb-ft) at 6,500 rpm.
+Top Speed: Over 200 km/h (approx. 124+ mph).
+</p>
+</div>
+<!--                         newest                            -->
+
+<div>
+    <p class="newest">THE NEWEST IN <span class="highlight">2026</span></p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div>
+     <img class="newest-1" src="img/motorbike/BMW m 1000 rr.jpg">
+    <div class="newest-1-p"><p>
+ BMW m 1000 rr:
+Displacement: 999 cc
+Maximum Power: 212 hp (156 kW) at 14,500 rpm.
+Maximum Torque: 113 Nm at 11,000 rpm.
+Top Speed: 189 mph (306 km/h).
+0–100 km/h (62 mph): Approx. 3.1 seconds.
+</p>
+</div>
+
+
+<div>
+     <img class="newest-2" src="img/motorbike/BMW R 1300 RS.JPG">
+    <div class="newest-2-p"><p>
+BMW R 1300 RS:
+Maximum Power: 145 hp (107 kW) at 7,750 rpm.
+Maximum Torque: 149 Nm (110 lb-ft) at 6,500 rpm.
+Top Speed: Approximately 149 mph (240 km/h).
+Acceleration (0–100 km/h): Approximately 3 seconds.
+</p>
+</div>
+
+
+<div>
+     <img class="newest-3" src="img/motorbike/bmw-r-12-gs-7.jpg">
+    <div class="newest-3-p"><p>
+Bmw-r-12-gs-7: 1,300 cc air/liquid-cooled twin-cylinder boxer.
+Performance: 145 hp at 7,750 rpm and 149 Nm (110 lb-ft) of torque.
+Top Speed: Approximately 149 mph (240 km/h).
+</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
